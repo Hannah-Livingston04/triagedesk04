@@ -1,0 +1,25 @@
+# Copy this file to .env and fill in real values. NEVER commit .env.
+
+# Required: signs the session cookie. Generate one with:
+#   python -c "import secrets; print(secrets.token_hex(32))"
+FLASK_SECRET_KEY=replace-with-a-long-random-string
+
+# Required: password technicians use to log in to the dashboard
+TECH_PASSWORD=choose-a-strong-password
+
+# AI triage (class key). If blank, the app uses its built-in keyword rules.
+OPENAI_API_KEY=your-class-api-key-here
+OPENAI_MODEL=gpt-5.4-nano
+# Only set this if your class uses a custom endpoint; otherwise leave blank
+OPENAI_BASE_URL=
+
+# Email alerts via Resend (https://resend.com). If blank, emails are skipped.
+RESEND_API_KEY=re_your_resend_key_here
+# Must use your Resend-verified domain (mail.khois.app)
+EMAIL_FROM=TriageDesk <support@mail.khois.app>
+# Where P1/P2 alerts to the IT team go
+ALERT_EMAIL=you@example.com
+
+# Optional
+DATABASE_PATH=triagedesk.db
+SESSION_COOKIE_SECURE=0
